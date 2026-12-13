@@ -89,9 +89,9 @@ La configuration standard de Nexora nécessite une connexion à un compte Nova S
 
 Une procédure alternative de configuration est également prévue. Pendant l'écran de configuration de Nexora, la combinaison de touches **SHIFT + F10** ouvre une invite de commandes du navigateur. La commande suivante peut alors être saisie :
 
-```bat
+
 nexora \config -bypass account.bat
-```
+
 
 Cette commande lance le script `account.bat` avec l'option `-bypass` afin de passer l'étape de connexion obligatoire à un compte Nova Space Connect et de poursuivre la configuration sans effectuer cette connexion.
 
