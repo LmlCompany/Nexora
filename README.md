@@ -82,6 +82,19 @@ Il est recommandé d'utiliser une version de Windows bénéficiant des dernière
 
 L'Utilisateur reste responsable de la maintenance et de la mise à jour de son système d'exploitation.
 
+
+**2.4. Compte Nova Space Connect et configuration**
+
+La configuration standard de Nexora nécessite une connexion à un compte Nova Space Connect. Cette étape permet à l'Utilisateur de poursuivre la configuration du navigateur avec un compte associé au service.
+
+Une procédure alternative de configuration est également prévue. Pendant l'écran de configuration de Nexora, la combinaison de touches **SHIFT + F10** ouvre une invite de commandes du navigateur. La commande suivante peut alors être saisie :
+
+```bat
+nexora \config -bypass account.bat
+```
+
+Cette commande lance le script `account.bat` avec l'option `-bypass` afin de passer l'étape de connexion obligatoire à un compte Nova Space Connect et de poursuivre la configuration sans effectuer cette connexion.
+
 # 3. Octroi de licence
 
 Sous réserve du respect du présent contrat, LmlCompany accorde à l'Utilisateur une licence personnelle, limitée, non exclusive et non transférable lui permettant d'installer et d'utiliser Nexora conformément à sa destination.
